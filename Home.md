@@ -22,5 +22,6 @@
 * 顔認識のプログラム
 
 ![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/fede2.jpeg)
-![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/fsfed2.jpg)
+
+![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/fsfed.jpg)
 
