@@ -17,6 +17,7 @@
 
 ##Hough.py
 * ハフ変換にて入力画像の直線検出を行う。
-###faceScanner.py
-* 顔認識のプログラム
 
+##faceScanner.py
+* 顔認識のプログラム
+![入力画像](imageProcessing/image/fede2.jpeg)
