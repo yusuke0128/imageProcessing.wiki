@@ -20,4 +20,5 @@
 
 ##faceScanner.py
 * 顔認識のプログラム
+
 ![入力画像](imageProcessing/image/fede2.jpeg)
