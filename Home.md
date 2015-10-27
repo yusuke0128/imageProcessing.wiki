@@ -67,8 +67,29 @@
 * 二次元フーリエ変換を行うプログラム
 
 入力画像
-![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/gochiusa.jpg)
+![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/lena.jpg)
 
 出力画像
-![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/%20Lap.jpg)
+![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/%20fft.jpg)
+
+##Bcp.py
+
+* 二値化を行うプログラム
+
+入力画像
+![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/lena.jpg)
+
+出力画像
+![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/bcp.jpg)
+
+##artFilter.py
+
+* 芸術の教科書風の画像に仕上げるフィルタ
+
+入力画像
+![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/lena.jpg)
+
+出力画像
+![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/art.jpg)
+
 
