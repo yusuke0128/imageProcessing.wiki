@@ -65,3 +65,10 @@
 ##FFT2D.py
 
 * 二次元フーリエ変換を行うプログラム
+
+入力画像
+![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/gochiusa.jpg)
+
+出力画像
+![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/%20Lap.jpg)
+
