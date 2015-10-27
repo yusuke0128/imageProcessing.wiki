@@ -18,29 +18,36 @@
 ##Hough.py
 * ハフ変換にて入力画像の直線検出を行う。
 
+入力画像
 ![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/sample.png)
 
+出力画像
 ![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/%20hough.png)
 
 ##PHough.py
 * 確率ハフ変換を行うプログラム。
 
+入力画像
 ![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/sample.png)
 
+出力画像
 ![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/%20Phough.png)
 
 ##faceScanner.py
 * 顔認識のプログラム。
 
+入力画像
 ![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/fede2.jpeg)
 
+出力画像
 ![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/%20fsfed.jpg)
 
 ##MedianFilter.py
 * メディアンフィルタのプログラム。
 
+入力画像
 ![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/gochiusa.jpg)
-
+出力画像
 ![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/%20median.jpg)
 
 
@@ -48,8 +55,10 @@
 
 * ラプラシアンフィルタのプログラム。
 
+入力画像
 ![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/gochiusa.jpg)
 
+出力画像
 ![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/%20Lap.jpg)
 
 
