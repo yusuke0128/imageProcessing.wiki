@@ -7,7 +7,15 @@
 * RGB色空間で入力した画像をHSV色空間、グレースケールに変換する。
 
 ##Bcp.py
-* 画像に対して二値化処理を行う。
+
+* 二値化を行うプログラム
+
+入力画像
+![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/lena.jpg)
+
+出力画像
+![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/bcp.jpg)
+
 
 ##Mozaiku.py
 * 画像のモザイク処理を行う。
@@ -72,15 +80,6 @@
 出力画像
 ![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/%20fft.jpg)
 
-##Bcp.py
-
-* 二値化を行うプログラム
-
-入力画像
-![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/lena.jpg)
-
-出力画像
-![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/bcp.jpg)
 
 ##artFilter.py
 
