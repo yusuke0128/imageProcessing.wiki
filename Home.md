@@ -91,4 +91,12 @@
 出力画像
 ![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/art.jpg)
 
+##labeling.py
 
+* ラベリング処理を行うプログラム
+
+入力画像
+![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/fede.jpeg)
+
+出力画像
+![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/%20lb.jpeg)
