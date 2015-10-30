@@ -56,7 +56,7 @@
 入力画像
 ![入力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/gochiusa.jpg)
 出力画像
-![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/%20median.jpg)
+![出力画像](https://github.com/yusuke0128/imageProcessing/blob/master/image/sa.jpg)
 
 
 ##Lapulacian.py
